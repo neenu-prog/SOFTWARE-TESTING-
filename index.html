@@ -4,185 +4,340 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Software Testing | Learning Portal</title>
+
 <style>
-* { box-sizing: border-box; margin: 0; padding: 0; }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-  font-family: Arial, sans-serif;
-  background: #f4f7fb;
-  color: #243047;
-  line-height: 1.6;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #26364a;
+    line-height: 1.6;
 }
+
+/* Header */
 header {
-  background: #142c50;
-  color: white;
-  padding: 30px 8%;
+    background: #142c50;
+    color: white;
+    padding: 35px 8%;
 }
-header h1 { font-size: 30px; }
-header p { color: #d8e5f7; margin-top: 5px; }
+
+header h1 {
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+header p {
+    color: #d8e5f7;
+    margin-top: 5px;
+}
+
+/* Navigation */
 nav {
-  background: #204875;
-  padding: 13px 8%;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 22px;
+    background: #204875;
+    padding: 14px 8%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
 }
-nav a { color: white; text-decoration: none; }
-nav a:hover { text-decoration: underline; }
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b9d9ff;
+}
+
+/* Hero Section */
 .hero {
-  padding: 55px 8%;
-  background: linear-gradient(120deg,#dceafe,#eef4ff);
+    padding: 65px 8%;
+    background: linear-gradient(120deg, #dceafe, #eef4ff);
 }
-.hero h2 { font-size: 32px; color: #163b68; }
-.hero p { margin-top: 12px; max-width: 650px; }
-main { padding: 30px 8%; }
-.section-title { margin-bottom: 18px; color: #163b68; }
+
+.hero h2 {
+    font-size: 34px;
+    color: #163b68;
+}
+
+.hero p {
+    margin-top: 12px;
+    max-width: 700px;
+    font-size: 16px;
+}
+
+/* Main Content */
+main {
+    padding: 40px 8%;
+}
+
+.section-title {
+    color: #163b68;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+/* Module Cards */
 .grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 18px;
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
 }
+
 .card {
-  background: white;
-  padding: 22px;
-  border-radius: 12px;
-  box-shadow: 0 3px 12px #0000000c;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px #00000012;
+    border-top: 4px solid #2b65a0;
+    transition: transform 0.2s;
 }
-.card h3 { color: #24558a; margin-bottom: 8px; }
-.card a { color: #1766b1; text-decoration: none; }
-section { margin-bottom: 38px; }
-.upload {
-  background: #e5efff;
-  padding: 25px;
-  border-radius: 12px;
+
+.card:hover {
+    transform: translateY(-4px);
 }
-.btn {
-  display: inline-block;
-  margin-top: 12px;
-  background: #205c9b;
-  color: white;
-  padding: 10px 18px;
-  border-radius: 6px;
-  text-decoration: none;
+
+.card h3 {
+    color: #24558a;
+    font-size: 21px;
+    margin-bottom: 10px;
 }
+
+.card p {
+    margin-bottom: 12px;
+}
+
+/* PPT Link */
+.ppt-link {
+    display: block;
+    background: #edf4fc;
+    color: #175a9b;
+    padding: 11px;
+    margin-top: 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.ppt-link:hover {
+    background: #d9eaff;
+}
+
+/* Coming Soon */
+.coming-soon {
+    color: #888;
+    font-size: 14px;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+/* About */
+.about {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0000000c;
+}
+
+section {
+    margin-bottom: 45px;
+}
+
+/* Footer */
 footer {
-  background: #142c50;
-  color: white;
-  text-align: center;
-  padding: 22px;
+    background: #142c50;
+    color: white;
+    text-align: center;
+    padding: 25px;
 }
-@media(max-width:600px) {
-  header h1 { font-size: 23px; }
-  .hero h2 { font-size: 25px; }
+
+footer p {
+    margin: 4px;
+    font-size: 14px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    main {
+        padding: 25px 5%;
+    }
 }
 </style>
 </head>
+
 <body>
 
+<!-- HEADER -->
 <header>
-  <h1>SOFTWARE TESTING</h1>
-  <p>Learning Portal | Notes | Presentations | Study Materials</p>
+    <h1>SOFTWARE TESTING</h1>
+    <p>Course Learning Portal</p>
+    <p>Department of Computer Science and Engineering</p>
 </header>
 
+<!-- NAVIGATION -->
 <nav>
-  <a href="#home">Home</a>
-  <a href="#units">Course Units</a>
-  <a href="#materials">Study Materials</a>
-  <a href="#upload">Student Upload</a>
-  <a href="#about">About</a>
+    <a href="#home">Home</a>
+    <a href="#modules">Modules</a>
+    <a href="#about">About</a>
 </nav>
 
+<!-- HOME -->
 <div class="hero" id="home">
-  <h2>Welcome to the Software Testing Learning Portal</h2>
-  <p>A digital learning space for students to access lecture notes,
-  presentations, reference materials and other resources related
-  to Software Testing.</p>
+
+    <h2>Welcome to Software Testing</h2>
+
+    <p>
+        Welcome to the Software Testing Learning Portal.
+        This platform provides access to module-wise
+        PowerPoint presentations to support classroom
+        learning and independent study.
+    </p>
+
 </div>
 
 <main>
 
-<section id="units">
-  <h2 class="section-title">Course Units</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>Unit 1</h3>
-      <p>Introduction to Software Testing</p>
-      <a href="#materials">View Materials →</a>
+<!-- MODULES -->
+<section id="modules">
+
+    <h2 class="section-title">
+        Module-wise PPT Presentations
+    </h2>
+
+    <div class="grid">
+
+        <!-- MODULE 1 -->
+        <div class="card">
+
+            <h3>Module 1</h3>
+
+            <p>PowerPoint Presentations</p>
+
+            <a class="ppt-link"
+               href="Module-1/st%20mod%201.pptx"
+               download>
+               📊 ST Mod 1 PPT
+            </a>
+
+        </div>
+
+        <!-- MODULE 2 -->
+        <div class="card">
+
+            <h3>Module 2</h3>
+
+            <p>PowerPoint Presentations</p>
+
+            <div class="coming-soon">
+                PPTs Coming Soon
+            </div>
+
+        </div>
+
+        <!-- MODULE 3 -->
+        <div class="card">
+
+            <h3>Module 3</h3>
+
+            <p>PowerPoint Presentations</p>
+
+            <div class="coming-soon">
+                PPTs Coming Soon
+            </div>
+
+        </div>
+
+        <!-- MODULE 4 -->
+        <div class="card">
+
+            <h3>Module 4</h3>
+
+            <p>PowerPoint Presentations</p>
+
+            <div class="coming-soon">
+                PPTs Coming Soon
+            </div>
+
+        </div>
+
+        <!-- MODULE 5 -->
+        <div class="card">
+
+            <h3>Module 5</h3>
+
+            <p>PowerPoint Presentations</p>
+
+            <div class="coming-soon">
+                PPTs Coming Soon
+            </div>
+
+        </div>
+
     </div>
-    <div class="card">
-      <h3>Unit 2</h3>
-      <p>Software Testing Techniques</p>
-      <a href="#materials">View Materials →</a>
-    </div>
-    <div class="card">
-      <h3>Unit 3</h3>
-      <p>Test Planning and Management</p>
-      <a href="#materials">View Materials →</a>
-    </div>
-    <div class="card">
-      <h3>Unit 4</h3>
-      <p>Test Automation</p>
-      <a href="#materials">View Materials →</a>
-    </div>
-    <div class="card">
-      <h3>Unit 5</h3>
-      <p>Advanced Software Testing</p>
-      <a href="#materials">View Materials →</a>
-    </div>
-  </div>
+
 </section>
 
-<section id="materials">
-  <h2 class="section-title">Study Materials</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>Lecture Notes</h3>
-      <p>Access unit-wise lecture notes.</p>
-    </div>
-    <div class="card">
-      <h3>PowerPoint Presentations</h3>
-      <p>Access classroom presentations.</p>
-    </div>
-    <div class="card">
-      <h3>Question Bank</h3>
-      <p>Practice questions and assignments.</p>
-    </div>
-    <div class="card">
-      <h3>Reference Materials</h3>
-      <p>Additional learning resources.</p>
-    </div>
-  </div>
-</section>
-
-<section id="upload">
-  <div class="upload">
-    <h2>Student Contribution</h2>
-    <p>Have useful notes, presentations or study materials?
-    Share them with your classmates.</p>
-    <a class="btn" href="https://forms.google.com" target="_blank">
-      Submit Study Materials
-    </a>
-    <p><small>Faculty approval is recommended before publishing submissions.</small></p>
-  </div>
-</section>
-
+<!-- ABOUT -->
 <section id="about">
-  <h2 class="section-title">About This Portal</h2>
-  <div class="card">
-    <p>This portal is designed to support teaching and learning
-    in Software Testing. Students can access course resources
-    and contribute useful academic materials.</p>
-    <p><b>Course:</b> Software Testing</p>
-    <p><b>Department:</b> Computer Science and Engineering</p>
-  </div>
+
+    <h2 class="section-title">About This Portal</h2>
+
+    <div class="about">
+
+        <p>
+            This Software Testing Learning Portal is
+            designed to provide students with easy access
+            to classroom PowerPoint presentations.
+        </p>
+
+        <p><b>Subject:</b> Software Testing</p>
+
+        <p>
+            <b>Department:</b>
+            Computer Science and Engineering
+        </p>
+
+    </div>
+
 </section>
 
 </main>
 
+<!-- FOOTER -->
 <footer>
-  <p>Software Testing Learning Portal</p>
-  <p>Department of Computer Science and Engineering</p>
+
+    <p>Software Testing Learning Portal</p>
+
+    <p>
+        Department of Computer Science and Engineering
+    </p>
+
 </footer>
 
 </body>
 </html>
+
+ 
+  
