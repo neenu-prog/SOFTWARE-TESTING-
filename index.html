@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Software Testing | Neenu Daniel</title>
+<title>Software Testing | CST458 | Neenu Daniel</title>
 
 <style>
 * {
@@ -25,7 +25,8 @@ body {
     line-height: 1.6;
 }
 
-/* NAVBAR */
+/* NAVIGATION BAR */
+
 .navbar {
     background: #101d38;
     color: white;
@@ -38,13 +39,13 @@ body {
 }
 
 .logo {
-    font-size: 20px;
+    font-size: 21px;
     font-weight: bold;
     letter-spacing: 1px;
 }
 
 .logo span {
-    color: #8bb9ff;
+    color: #91bcff;
 }
 
 .nav-links {
@@ -56,13 +57,15 @@ body {
     color: #e0eaff;
     text-decoration: none;
     font-size: 14px;
+    font-weight: 500;
 }
 
 .nav-links a:hover {
-    color: #8bb9ff;
+    color: #91bcff;
 }
 
-/* HERO */
+/* HERO SECTION */
+
 .hero {
     background: linear-gradient(130deg, #101d38, #244e80);
     color: white;
@@ -70,7 +73,7 @@ body {
 }
 
 .hero-content {
-    max-width: 850px;
+    max-width: 900px;
 }
 
 .tag {
@@ -94,9 +97,15 @@ body {
     color: #91bcff;
 }
 
+.hero h2 {
+    font-size: 25px;
+    color: #c5dcff;
+    font-weight: 500;
+}
+
 .hero p {
     color: #d3e0f4;
-    max-width: 650px;
+    max-width: 700px;
     font-size: 16px;
     margin-top: 18px;
 }
@@ -104,7 +113,7 @@ body {
 .hero-btn {
     display: inline-block;
     margin-top: 28px;
-    background: #ffffff;
+    background: white;
     color: #183b67;
     text-decoration: none;
     padding: 13px 24px;
@@ -118,33 +127,35 @@ body {
     transform: translateY(-2px);
 }
 
-/* STATS */
-.stats {
+/* COURSE INFORMATION */
+
+.course-info {
     display: flex;
-    gap: 18px;
+    gap: 15px;
     flex-wrap: wrap;
-    margin-top: 35px;
+    margin-top: 30px;
 }
 
-.stat {
+.info-item {
     background: #ffffff18;
-    border: 1px solid #ffffff30;
-    border-radius: 10px;
-    padding: 12px 20px;
+    border: 1px solid #ffffff35;
+    padding: 12px 18px;
+    border-radius: 9px;
 }
 
-.stat h3 {
-    font-size: 21px;
-    color: #ffffff;
+.info-item small {
+    display: block;
+    color: #b9d0ef;
+    font-size: 11px;
 }
 
-.stat p {
-    margin: 0;
-    font-size: 12px;
-    color: #d3e0f4;
+.info-item strong {
+    font-size: 14px;
+    color: white;
 }
 
-/* MAIN */
+/* MAIN CONTENT */
+
 main {
     padding: 55px 8%;
 }
@@ -163,7 +174,8 @@ main {
     margin-top: 5px;
 }
 
-/* MODULE GRID */
+/* MODULE CARDS */
+
 .module-grid {
     display: grid;
     grid-template-columns:
@@ -178,8 +190,6 @@ main {
     border: 1px solid #e3eaf4;
     box-shadow: 0 5px 18px #172f5310;
     transition: 0.3s;
-    position: relative;
-    overflow: hidden;
 }
 
 .module-card:hover {
@@ -188,17 +198,17 @@ main {
 }
 
 .module-number {
-    width: 48px;
-    height: 48px;
+    width: 50px;
+    height: 50px;
     background: #e9f1ff;
     color: #285b99;
     border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 17px;
+    font-size: 18px;
     font-weight: bold;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
 .module-card h3 {
@@ -210,8 +220,10 @@ main {
 .module-card p {
     color: #78879a;
     font-size: 14px;
-    margin-bottom: 18px;
+    margin-bottom: 15px;
 }
+
+/* STATUS */
 
 .status {
     display: inline-block;
@@ -231,7 +243,8 @@ main {
     color: #798497;
 }
 
-/* PPT LINK */
+/* PPT DOWNLOAD LINK */
+
 .ppt-link {
     display: block;
     background: #eef4ff;
@@ -251,6 +264,7 @@ main {
 }
 
 /* LEARNING MESSAGE */
+
 .learning {
     background: linear-gradient(120deg, #e5efff, #f0f5ff);
     padding: 35px;
@@ -268,13 +282,15 @@ main {
     color: #64748b;
 }
 
-/* ABOUT */
+/* ABOUT SECTION */
+
 .about {
     margin-top: 55px;
     background: white;
     padding: 30px;
     border-radius: 14px;
     border: 1px solid #e3eaf4;
+    box-shadow: 0 4px 15px #172f5309;
 }
 
 .about h2 {
@@ -284,14 +300,16 @@ main {
 
 .about p {
     color: #64748b;
+    margin-top: 8px;
 }
 
 /* FOOTER */
+
 footer {
     background: #101d38;
     color: white;
     text-align: center;
-    padding: 28px 15px;
+    padding: 30px 15px;
 }
 
 footer p {
@@ -300,13 +318,14 @@ footer p {
 }
 
 footer .creator {
-    color: #9fc4ff;
+    color: #91bcff;
     font-weight: bold;
-    font-size: 16px;
+    font-size: 17px;
     margin-top: 12px;
 }
 
-/* RESPONSIVE */
+/* MOBILE RESPONSIVE */
+
 @media(max-width: 650px) {
 
     .navbar {
@@ -324,6 +343,10 @@ footer .creator {
 
     .hero h1 {
         font-size: 34px;
+    }
+
+    .hero h2 {
+        font-size: 21px;
     }
 
     main {
@@ -344,6 +367,7 @@ footer .creator {
 <body>
 
 <!-- NAVIGATION -->
+
 <nav class="navbar">
 
     <div class="logo">
@@ -358,48 +382,50 @@ footer .creator {
 
 </nav>
 
+
 <!-- HERO SECTION -->
+
 <header class="hero" id="home">
 
     <div class="hero-content">
 
         <div class="tag">
-            YOUR DIGITAL CLASSROOM
+            KTU B.TECH 2019 SCHEME
         </div>
 
         <h1>
-            Learn. Explore. <span>Test.</span>
+            SOFTWARE <span>TESTING</span>
         </h1>
 
-        <h2>Build Quality Software.</h2>
+        <h2>Learn. Explore. Test.</h2>
 
         <p>
             Welcome to the Software Testing Learning Hub.
             Explore classroom PowerPoint presentations
-            organized module by module. Learn concepts,
-            strengthen your understanding and develop
-            your software testing skills.
+            organized module by module. Strengthen your
+            understanding of software testing concepts
+            and develop your testing skills.
         </p>
 
         <a href="#modules" class="hero-btn">
             Explore Modules →
         </a>
 
-        <div class="stats">
+        <div class="course-info">
 
-            <div class="stat">
-                <h3>05</h3>
-                <p>Course Modules</p>
+            <div class="info-item">
+                <small>COURSE CODE</small>
+                <strong>CST458</strong>
             </div>
 
-            <div class="stat">
-                <h3>PPT</h3>
-                <p>Learning Resources</p>
+            <div class="info-item">
+                <small>REGULATION</small>
+                <strong>KTU 2019</strong>
             </div>
 
-            <div class="stat">
-                <h3>01</h3>
-                <p>Portal</p>
+            <div class="info-item">
+                <small>DEPARTMENT</small>
+                <strong>CSE</strong>
             </div>
 
         </div>
@@ -408,9 +434,11 @@ footer .creator {
 
 </header>
 
+
 <main>
 
 <!-- MODULE SECTION -->
+
 <section id="modules">
 
     <div class="section-heading">
@@ -418,7 +446,7 @@ footer .creator {
         <h2>Explore Course Modules</h2>
 
         <p>
-            Select a module to access its PowerPoint presentations.
+            Access PowerPoint presentations for each module.
         </p>
 
     </div>
@@ -426,6 +454,7 @@ footer .creator {
     <div class="module-grid">
 
         <!-- MODULE 1 -->
+
         <div class="module-card">
 
             <div class="module-number">01</div>
@@ -446,7 +475,9 @@ footer .creator {
 
         </div>
 
+
         <!-- MODULE 2 -->
+
         <div class="module-card">
 
             <div class="module-number">02</div>
@@ -461,7 +492,9 @@ footer .creator {
 
         </div>
 
+
         <!-- MODULE 3 -->
+
         <div class="module-card">
 
             <div class="module-number">03</div>
@@ -476,7 +509,9 @@ footer .creator {
 
         </div>
 
+
         <!-- MODULE 4 -->
+
         <div class="module-card">
 
             <div class="module-number">04</div>
@@ -491,7 +526,9 @@ footer .creator {
 
         </div>
 
+
         <!-- MODULE 5 -->
+
         <div class="module-card">
 
             <div class="module-number">05</div>
@@ -510,7 +547,9 @@ footer .creator {
 
 </section>
 
+
 <!-- LEARNING MESSAGE -->
+
 <section class="learning">
 
     <h2>Happy Learning!</h2>
@@ -522,20 +561,30 @@ footer .creator {
 
 </section>
 
-<!-- ABOUT -->
+
+<!-- ABOUT SECTION -->
+
 <section class="about" id="about">
 
-    <h2>About This Portal</h2>
+    <h2>About This Learning Hub</h2>
 
     <p>
         The Software Testing Learning Hub is a dedicated
         academic platform designed to provide students
         with easy access to classroom PowerPoint
-        presentations and course learning resources.
+        presentations.
     </p>
 
-    <p style="margin-top:12px;">
+    <p>
         <strong>Subject:</strong> Software Testing
+    </p>
+
+    <p>
+        <strong>Course Code:</strong> CST458
+    </p>
+
+    <p>
+        <strong>Regulation:</strong> KTU B.Tech 2019 Scheme
     </p>
 
     <p>
@@ -547,7 +596,9 @@ footer .creator {
 
 </main>
 
+
 <!-- FOOTER -->
+
 <footer>
 
     <p>SOFTWARE TESTING | LEARNING HUB</p>
@@ -558,6 +609,10 @@ footer .creator {
 
     <p>
         Department of Computer Science and Engineering
+    </p>
+
+    <p>
+        KTU B.Tech 2019 Scheme | CST458
     </p>
 
     <p>© 2026 All Rights Reserved</p>
