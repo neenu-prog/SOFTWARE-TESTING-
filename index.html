@@ -83,7 +83,31 @@
     .footer p{margin:4px 0}
     @media(max-width:800px){.resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.welcome{grid-template-columns:1fr}.hero{padding:45px 0 50px}}
     @media(max-width:620px){.container{width:91%}.topline .container{font-size:10px}.hero{padding:38px 0 44px}.hero-description{font-size:14px}.hero-meta{gap:12px;flex-direction:column}.nav-inner{width:100%}nav a{padding:13px 11px}.resource-grid{grid-template-columns:1fr}.resource-card{min-height:unset}.section-head{align-items:flex-start;flex-direction:column;gap:8px}.assignment-list{padding:0 15px}.assignment-header{padding:16px}.assignment-row{grid-template-columns:38px minmax(0,1fr);gap:10px;padding:16px 0}.assignment-actions{grid-column:2}.submission-panel{display:block;padding:18px}.submission-actions{margin-top:13px}.welcome-main{padding:21px}}
-  </style>
+
+    /* MCQ 1 assessment */
+    .quiz-panel{display:none;margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow);padding:24px}
+    .quiz-panel.is-open{display:block}
+    .quiz-top{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;margin-bottom:18px}
+    .quiz-top h3{margin:0;color:var(--navy);font-size:20px}
+    .quiz-top p{margin:4px 0 0;color:var(--muted);font-size:13px}
+    .quiz-student{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0 22px}
+    .quiz-student label{display:block;font-size:13px;font-weight:700;color:var(--navy)}
+    .quiz-student input{width:100%;margin-top:6px;padding:11px 12px;border:1px solid #cfd8e6;border-radius:8px;font:inherit}
+    .quiz-question{padding:17px 0;border-top:1px solid var(--line)}
+    .quiz-question h4{margin:0 0 11px;color:var(--navy);font-size:15px}
+    .quiz-option{display:flex;align-items:flex-start;gap:9px;margin:8px 0;padding:9px 11px;border:1px solid var(--line);border-radius:8px;cursor:pointer;font-size:14px}
+    .quiz-option:hover{background:#f7f9ff;border-color:#cbd7fa}
+    .quiz-option input{margin-top:4px;accent-color:var(--blue)}
+    .quiz-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+    .quiz-result{display:none;margin-top:20px;padding:18px;border-radius:10px;background:#edf3ff;border:1px solid #d9e4ff}
+    .quiz-result.is-visible{display:block}
+    .quiz-result h4{margin:0 0 5px;color:var(--navy)}
+    .quiz-result p{margin:5px 0;color:var(--ink)}
+    .quiz-feedback{margin-top:15px}
+    .quiz-feedback li{margin:8px 0;font-size:13px}
+    .quiz-close{border:0;background:transparent;color:var(--muted);font-size:22px;cursor:pointer}
+    @media(max-width:620px){.quiz-panel{padding:17px}.quiz-student{grid-template-columns:1fr}.quiz-top{gap:8px}}
+\n  </style>
 </head>
 <body>
   <div class="topline">
@@ -211,11 +235,35 @@
         <span class="section-count">05 Assessments</span>
       </div>
       <div class="resource-grid">
-        <article class="resource-card"><div class="card-top"><span class="module-label">MCQ 01</span><span class="resource-icon">✓</span></div><h3>Module 1 Assessment</h3><p>Check your understanding of Module 1.</p><a class="btn secondary small" href="#" onclick="alert('Add the Module 1 quiz link here.');return false">Start assessment&nbsp; ↗</a></article>
+        <article class="resource-card"><div class="card-top"><span class="module-label">MCQ 01</span><span class="resource-icon">✓</span></div><h3>Testing Levels &amp; System Testing</h3><p>10 questions on testing levels and types of system testing.</p><a class="btn secondary small" href="#mcq1-quiz" onclick="openMCQ1();return false">Start assessment&nbsp; ↗</a></article>
         <article class="resource-card"><div class="card-top"><span class="module-label">MCQ 02</span><span class="resource-icon">✓</span></div><h3>Module 2 Assessment</h3><p>Check your understanding of Module 2.</p><a class="btn secondary small" href="#" onclick="alert('Add the Module 2 quiz link here.');return false">Start assessment&nbsp; ↗</a></article>
         <article class="resource-card"><div class="card-top"><span class="module-label">MCQ 03</span><span class="resource-icon">✓</span></div><h3>Module 3 Assessment</h3><p>Check your understanding of Module 3.</p><a class="btn secondary small" href="#" onclick="alert('Add the Module 3 quiz link here.');return false">Start assessment&nbsp; ↗</a></article>
         <article class="resource-card"><div class="card-top"><span class="module-label">MCQ 04</span><span class="resource-icon">✓</span></div><h3>Module 4 Assessment</h3><p>Check your understanding of Module 4.</p><a class="btn secondary small" href="#" onclick="alert('Add the Module 4 quiz link here.');return false">Start assessment&nbsp; ↗</a></article>
         <article class="resource-card"><div class="card-top"><span class="module-label">MCQ 05</span><span class="resource-icon">✓</span></div><h3>Module 5 Assessment</h3><p>Check your understanding of Module 5.</p><a class="btn secondary small" href="#" onclick="alert('Add the Module 5 quiz link here.');return false">Start assessment&nbsp; ↗</a></article>
+      </div>
+
+      <div class="quiz-panel" id="mcq1-quiz" aria-labelledby="mcq1-title">
+        <div class="quiz-top">
+          <div><h3 id="mcq1-title">MCQ 1 – Testing Levels and System Testing Types</h3>
+          <p>Answer all 10 questions. Select one answer unless the question says “Select all that apply”.</p></div>
+          <button class="quiz-close" type="button" aria-label="Close assessment" onclick="closeMCQ1()">×</button>
+        </div>
+        <form id="mcq1-form">
+          <div class="quiz-student">
+            <label for="mcq1-name">Student Name
+              <input id="mcq1-name" name="studentName" type="text" autocomplete="name" required>
+            </label>
+            <label for="mcq1-register">Register Number
+              <input id="mcq1-register" name="registerNumber" type="text" required>
+            </label>
+          </div>
+          <div id="mcq1-questions"></div>
+          <div class="quiz-actions">
+            <button class="btn" type="submit">Submit Assessment</button>
+            <button class="btn secondary" type="button" onclick="resetMCQ1()">Reset Answers</button>
+          </div>
+        </form>
+        <div class="quiz-result" id="mcq1-result" aria-live="polite"></div>
       </div>
     </section>
   </main>
@@ -228,5 +276,74 @@
       <p>Viswajyothi College of Engineering &amp; Technology</p>
     </div>
   </footer>
-</body>
+
+<script>
+const mcq1Data = [
+  {q:"Which level of testing verifies individual functions, methods or components independently?",o:["Unit Testing","Integration Testing","System Testing","Acceptance Testing"],a:[0],e:"Unit testing checks individual functions or components independently."},
+  {q:"Which testing level checks whether different software modules work correctly when combined?",o:["Unit Testing","Integration Testing","System Testing","Acceptance Testing"],a:[1],e:"Integration testing verifies communication and interaction between combined modules."},
+  {q:"Which testing level evaluates the complete integrated software application against its specified requirements?",o:["Unit Testing","Integration Testing","System Testing","Component Testing"],a:[2],e:"System testing evaluates the complete integrated application."},
+  {q:"Which testing is performed to determine whether the software satisfies customer or end-user requirements?",o:["Unit Testing","Integration Testing","System Testing","Acceptance Testing"],a:[3],e:"Acceptance testing determines whether the software meets user or customer requirements."},
+  {q:"Which type of System Testing checks how the application behaves under heavy user traffic or workload?",o:["Security Testing","Performance Testing","Usability Testing","Recovery Testing"],a:[1],e:"Performance testing evaluates system behaviour under different workloads."},
+  {q:"Which type of System Testing checks whether a system can recover after a crash or hardware failure?",o:["Stress Testing","Usability Testing","Recovery Testing","Compatibility Testing"],a:[2],e:"Recovery testing verifies the system's ability to restore operation after a failure."},
+  {q:"Which type of System Testing checks whether unauthorized users can access protected data?",o:["Security Testing","Performance Testing","Recovery Testing","Load Testing"],a:[0],e:"Security testing checks authentication, authorization and protection of data."},
+  {q:"Which type of System Testing verifies that an application works correctly across different browsers, operating systems and devices?",o:["Stress Testing","Compatibility Testing","Recovery Testing","Security Testing"],a:[1],e:"Compatibility testing checks software operation across different platforms and environments."},
+  {q:"An online shopping application is tested with 5,000 simultaneous users to check its response time and throughput. Which testing is being performed?",o:["Usability Testing","Recovery Testing","Performance Testing","Security Testing"],a:[2],e:"Performance testing measures response time and throughput under workload."},
+  {q:"Which of the following are types of System Testing? Select all that apply.",o:["Performance Testing","Security Testing","Recovery Testing","Unit Testing"],a:[0,1,2],multi:true,e:"Performance, security and recovery testing are system testing types. Unit testing is a separate testing level."}
+];
+
+function renderMCQ1(){
+  const host=document.getElementById("mcq1-questions");
+  host.innerHTML=mcq1Data.map((item,i)=>`
+    <div class="quiz-question">
+      <h4>${i+1}. ${item.q}</h4>
+      ${item.o.map((option,j)=>`
+        <label class="quiz-option">
+          <input type="${item.multi?'checkbox':'radio'}" name="mcq1-q${i}" value="${j}">
+          <span>${String.fromCharCode(65+j)}. ${option}</span>
+        </label>`).join("")}
+    </div>`).join("");
+}
+function openMCQ1(){
+  const panel=document.getElementById("mcq1-quiz");
+  panel.classList.add("is-open");
+  renderMCQ1();
+  panel.scrollIntoView({behavior:"smooth",block:"start"});
+}
+function closeMCQ1(){document.getElementById("mcq1-quiz").classList.remove("is-open");}
+function resetMCQ1(){
+  document.getElementById("mcq1-form").reset();
+  const result=document.getElementById("mcq1-result");
+  result.classList.remove("is-visible");
+  result.innerHTML="";
+}
+document.getElementById("mcq1-form").addEventListener("submit",function(event){
+  event.preventDefault();
+  const name=document.getElementById("mcq1-name").value.trim();
+  const reg=document.getElementById("mcq1-register").value.trim();
+  if(!name||!reg){alert("Please enter your name and register number.");return;}
+  let score=0;
+  const details=mcq1Data.map((item,i)=>{
+    const selected=[...document.querySelectorAll(`[name="mcq1-q${i}"]:checked`)].map(el=>Number(el.value)).sort();
+    const correct=item.a.slice().sort();
+    const ok=selected.length===correct.length && selected.every((v,k)=>v===correct[k]);
+    if(ok)score++;
+    return `<li><strong>Question ${i+1}: ${ok?"Correct":"Incorrect"}.</strong> ${item.e}</li>`;
+  });
+  const percent=Math.round(score/mcq1Data.length*100);
+  const result=document.getElementById("mcq1-result");
+  result.innerHTML=`<h4>Assessment Result</h4>
+    <p><strong>Student:</strong> ${escapeQuizText(name)}</p>
+    <p><strong>Register Number:</strong> ${escapeQuizText(reg)}</p>
+    <p><strong>Score:</strong> ${score} / ${mcq1Data.length} (${percent}%)</p>
+    <p>${percent>=80?"Excellent work!":percent>=50?"Good effort. Review the explanations below.":"Keep practising and revise the topics below."}</p>
+    <div class="quiz-feedback"><strong>Answer review</strong><ol>${details.join("")}</ol></div>
+    <button class="btn secondary small" type="button" onclick="window.print()">Print Result</button>`;
+  result.classList.add("is-visible");
+  result.scrollIntoView({behavior:"smooth",block:"start"});
+});
+function escapeQuizText(value){
+  return value.replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
+}
+</script>
+\n</body>
 </html>
